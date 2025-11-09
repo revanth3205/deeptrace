@@ -3,7 +3,7 @@ import requests
 from serpapi import GoogleSearch
 
 # --- CONFIGURATION ---
-SERP_API_KEY = "676f1b7958d9a4a202841590d56e07cb72a77aa2ce220958f0e26ae990872ef5"  # 🔑 Replace with your SerpApi key
+SERP_API_KEY = "____"  # 🔑 Replace with your SerpApi key
 IMAGE_PATH =  "informationofimage\horse.jpg"           # 🖼️ Replace with your local image path
 OUTPUT_DIR = "results"              # 📂 Folder to save output images
 
@@ -42,3 +42,4 @@ for i, match in enumerate(visual_matches[:5]):  # limit to first 5 matches
     print(f"✅ Saved: {out_path}")
 
 print("\n🧩 Reverse image search complete!")
+
